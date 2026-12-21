@@ -60,3 +60,7 @@ npm run zip    # dist/inline-translate-<version>.zip for the Chrome Web Store
 `store/` has the Chrome Web Store screenshots (1280×800); [STORE_LISTING.md](STORE_LISTING.md) has the listing text.
 
 See [Privacy Policy](PRIVACY.md).
+
+## More
+
+More projects and engineering notes: [Oprekan](https://oprekan.tund.uk/)
